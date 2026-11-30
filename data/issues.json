@@ -1,6 +1,18 @@
 [
   {
     "kind": "ai",
+    "date": "2026-11-23",
+    "title": "怎样衡量预训练进展与工具开销",
+    "intro": "本期讨论如何用困惑度观察预训练进展，也关注接入 MCP 工具时，工具描述会占用多少上下文。",
+    "tags": [
+      "模型预训练",
+      "MCP"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-11-23",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
     "date": "2026-11-22",
     "title": "如何审查 AI 辅助的形式化证明",
     "intro": "本期从 AI 辅助数学证明的报道切入，讨论大型 Lean 证明的独立审阅，也涉及前沿模型系统卡中的安全评估。",
