@@ -1,5 +1,54 @@
 [
   {
+    "kind": "recsys",
+    "date": "2026-11-25",
+    "title": "让智能体直接调整推荐模型权重",
+    "intro": "本期关注 Pinterest 探索用语言模型智能体修改推荐模型权重，也介绍稀疏检索如何保留品牌和型号等字面信号。",
+    "tags": [
+      "推荐系统",
+      "权重编辑",
+      "稀疏检索"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-11-25",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-11-25",
+    "title": "用 Lean 审核代数复杂性证明",
+    "intro": "本期梳理两份关于 VP 与 VNP 的证明声明，关注形式化验证如何帮助研究者审查这类数学结果。",
+    "tags": [
+      "AI 科研",
+      "形式化验证"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-11-25",
+    "reprint": true
+  },
+  {
+    "kind": "recsys",
+    "date": "2026-11-24",
+    "title": "让向量检索可解释、可迁移",
+    "intro": "本期对照两种检索方法，一种按可读维度分解相似度，另一种用锚点对齐不同编码器的表示。",
+    "tags": [
+      "向量检索",
+      "可解释性"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-11-24",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-11-24",
+    "title": "从困惑度曲线观察模型预训练",
+    "intro": "本期解读日报讨论的模型困惑度曲线，关注它能反映哪些预训练变化，以及这个指标对后训练阶段的解释边界。",
+    "tags": [
+      "模型预训练",
+      "困惑度"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-11-24",
+    "reprint": true
+  },
+  {
     "kind": "ai",
     "date": "2026-11-23",
     "title": "怎样衡量预训练进展与工具开销",
