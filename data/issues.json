@@ -1,6 +1,30 @@
 [
   {
     "kind": "recsys",
+    "date": "2026-11-27",
+    "title": "歌曲、歌单和播客如何共享推荐信号",
+    "intro": "本期介绍网易云音乐的 CAMAR，关注统一训练时怎样区分各类音频的偏好信号，减轻不同场景之间的负迁移。",
+    "tags": [
+      "音频推荐",
+      "多域学习"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-11-27",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-11-27",
+    "title": "直接编辑模型权重与对齐内部表征",
+    "intro": "本期对照两项研究，一项用语言模型定位并修改另一个模型的权重，另一项用旋转和缩放对齐不同模型的内部表征，并测试能传递多少信息。",
+    "tags": [
+      "权重编辑",
+      "表征对齐"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-11-27",
+    "reprint": true
+  },
+  {
+    "kind": "recsys",
     "date": "2026-11-26",
     "title": "在同一模型中联合训练召回与排序",
     "intro": "本期介绍 LazUnirec 如何在一个 Transformer 中联合训练召回与排序，并用混合专家和不确定性估计缓解两类任务的优化冲突。",
