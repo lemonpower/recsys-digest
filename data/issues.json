@@ -1,5 +1,18 @@
 [
   {
+    "kind": "ai",
+    "date": "2026-11-28",
+    "title": "怎样核验 AI 生成界面里的数据",
+    "intro": "本期从 Forge 的审计案例出发，梳理分页遗漏、空数据和错误状态为何容易被界面掩盖，以及怎样把这些问题变成可重复运行的测试。",
+    "tags": [
+      "软件测试",
+      "编程智能体",
+      "数据核验"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-11-28",
+    "reprint": true
+  },
+  {
     "kind": "recsys",
     "date": "2026-11-27",
     "title": "歌曲、歌单和播客如何共享推荐信号",
@@ -33,8 +46,8 @@
       "召回与排序",
       "多任务学习"
     ],
-    "sourceUrl": "https://blog.recsys-frontier.com/en/article/rec-daily-en-2026-11-26",
-    "reprint": false
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-11-26",
+    "reprint": true
   },
   {
     "kind": "ai",
@@ -215,8 +228,8 @@
       "模型发布",
       "缓存成本"
     ],
-    "sourceUrl": "https://blog.recsys-frontier.com/en/article/ai-daily-en-2026-11-18",
-    "reprint": false
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-11-18",
+    "reprint": true
   },
   {
     "date": "2026-11-17",
