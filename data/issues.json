@@ -1,5 +1,70 @@
 [
   {
+    "kind": "recsys",
+    "date": "2026-12-02",
+    "title": "并行解码加速生成式召回",
+    "intro": "本期介绍 LAMP 如何用多个意图槽位并行生成候选，并保留语义码之间的关联。另介绍 CC-RankMixer 如何把训练中的耦合层折叠回原推理结构。",
+    "tags": [
+      "生成式召回",
+      "并行解码",
+      "排序模型"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-12-02",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-12-02",
+    "title": "Ergo 的推理部署与智能体工具选择",
+    "intro": "本期介绍 Amazon 发布的 Ergo 混合专家模型及其 vLLM 推理支持。IBM 的评估则考察工具目录中存在大量相似 API 时，怎样缩小候选范围以减少误选。",
+    "tags": [
+      "混合专家",
+      "模型推理",
+      "智能体评估"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-02",
+    "reprint": true
+  },
+  {
+    "kind": "recsys",
+    "date": "2026-12-01",
+    "title": "本地推荐的地理约束与商品图搜",
+    "intro": "本期介绍美团如何把地理邻近性编码进语义 ID，帮助模型生成用户实际可达的推荐候选。阿里电商图搜则用用户行为提取商品属性，以提高规格匹配的准确性。",
+    "tags": [
+      "生成式推荐",
+      "本地生活",
+      "多模态检索"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-12-01",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-12-01",
+    "title": "前沿模型的训练间隔与能力评估",
+    "intro": "本期介绍 Anthropic 延后下一代模型预训练并为新模型设置观察期的安排。另讨论预训练损失能否成为不同实验室比较模型能力的共同指标。",
+    "tags": [
+      "模型训练",
+      "发布流程",
+      "能力评估"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-01",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-11-30",
+    "title": "密码学研究进展与生成式推荐推理",
+    "intro": "本期梳理媒体关于 AI 实验室可能取得数学突破的报道，以及这些进展引发的模型发布讨论。另介绍 vLLM-GR 如何让多条候选解码路径共享同一份用户历史缓存。",
+    "tags": [
+      "密码学",
+      "模型发布",
+      "推理缓存"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-11-30",
+    "reprint": true
+  },
+  {
     "kind": "ai",
     "date": "2026-11-29",
     "title": "怎样衡量 AI 是否在加速自身研发",
