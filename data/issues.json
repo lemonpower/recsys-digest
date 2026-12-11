@@ -1,6 +1,32 @@
 [
   {
     "kind": "recsys",
+    "date": "2026-12-04",
+    "title": "加速检索与离线生成搜索标注",
+    "intro": "本期比较面向多向量检索的分区图索引与用 GPU 加速精确 BM25 检索的方案。另介绍 REAL 如何让多个智能体协作收集证据、复核判断，为搜索广告生成相关性标注。",
+    "tags": [
+      "检索加速",
+      "搜索广告",
+      "自动标注"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-12-04",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-12-04",
+    "title": "Molmo 3 如何理解图像中的空间关系",
+    "intro": "本期介绍 Molmo 3 如何在图像和视频理解的基础上增加三维定位与空间推理。文章还梳理了模型如何用专用 token 指向或分割画面中的对象。",
+    "tags": [
+      "多模态模型",
+      "空间推理",
+      "图像分割"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-04",
+    "reprint": true
+  },
+  {
+    "kind": "recsys",
     "date": "2026-12-03",
     "title": "精排模型如何按流量价值分配算力",
     "intro": "本期介绍腾讯 Moira 如何用价值路由为不同广告流量分配推理算力，让高价值请求使用更大的模型分支。另梳理生成式推荐中维持语义 ID 稳定性和改善分支选择的研究。",
