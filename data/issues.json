@@ -1,6 +1,71 @@
 [
   {
     "kind": "recsys",
+    "date": "2026-12-07",
+    "title": "用现有检索系统为画像生成提供反馈",
+    "intro": "本期介绍 Meta 如何用现有召回系统的排名结果为应用画像生成器提供训练信号。另介绍阿里如何在冻结推荐骨干的情况下，用轻量模型调整生成式解码的打分。",
+    "tags": [
+      "推荐召回",
+      "强化学习",
+      "生成式推荐"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-12-07",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-12-07",
+    "title": "用隐藏测试评估智能体复现科研",
+    "intro": "本期介绍 FrontierCS 2 如何让智能体重写论文的核心代码，再在隐藏测试集上逐项比较指标。这样的通过条件可以发现平均分掩盖的复现失败。",
+    "tags": [
+      "科研复现",
+      "智能体评测",
+      "隐藏测试"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-07",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-12-06",
+    "title": "AI 数学成果如何接受形式化验证",
+    "intro": "本期介绍 OpenAI 披露的一项仍待独立核验的四维拓扑研究，以及 DeepMind 开放的 Lean 4 形式化资料。两项进展分别涉及提出新数学结论和把证明转化为可由机器检查的形式。",
+    "tags": [
+      "形式化证明",
+      "Lean 4",
+      "数学研究"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-06",
+    "reprint": true
+  },
+  {
+    "kind": "recsys",
+    "date": "2026-12-05",
+    "title": "降低生成式重排的线上延迟",
+    "intro": "本期对照 Shopee 的跨轮缓存与快手的轻量纠错模块，介绍自回归重排如何减少重复计算并控制线上开销。",
+    "tags": [
+      "生成式重排",
+      "推理缓存",
+      "线上延迟"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-12-05",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-12-05",
+    "title": "前沿模型训练如何设定暂停条件",
+    "intro": "本期比较 Anthropic 与 OpenAI 对训练节奏的提议，涉及独立评估、能力阈值和新模型观察期。文章也讨论了预训练损失为何难以反映强化学习带来的能力变化。",
+    "tags": [
+      "训练治理",
+      "能力评估",
+      "预训练损失"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-05",
+    "reprint": true
+  },
+  {
+    "kind": "recsys",
     "date": "2026-12-04",
     "title": "加速检索与离线生成搜索标注",
     "intro": "本期比较面向多向量检索的分区图索引与用 GPU 加速精确 BM25 检索的方案。另介绍 REAL 如何让多个智能体协作收集证据、复核判断，为搜索广告生成相关性标注。",
