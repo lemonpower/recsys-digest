@@ -1,5 +1,18 @@
 [
   {
+    "kind": "ai",
+    "date": "2026-12-08",
+    "title": "编程助手如何在切换模型时复用缓存",
+    "intro": "本期以 GitHub Copilot Fusion 为例，介绍编程助手怎样按对话轮次选择模型和工作流。切换模型可能需要重算对话历史，能否复用缓存会影响多模型路由的实际成本。",
+    "tags": [
+      "编程助手",
+      "多模型路由",
+      "推理缓存"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-08",
+    "reprint": true
+  },
+  {
     "kind": "recsys",
     "date": "2026-12-07",
     "title": "用现有检索系统为画像生成提供反馈",
