@@ -1,6 +1,32 @@
 [
   {
     "kind": "recsys",
+    "date": "2026-12-11",
+    "title": "用辅助预测头减轻广告转化标签噪声",
+    "intro": "本期介绍 Meta 如何在增量训练中，用去噪后的软标签训练辅助头，让共享底座从中获益。主预测头沿用原始标签以维持转化率校准，上线时移除辅助头。",
+    "tags": [
+      "广告排序",
+      "转化率预测",
+      "增量训练"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-12-11",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-12-11",
+    "title": "预训练数据如何影响模型对齐",
+    "intro": "本期介绍 Anthropic 如何通过调整预训练数据和测试基础模型，追踪失准行为的来源。文章还讨论了在预训练阶段筛查高风险数据的做法。",
+    "tags": [
+      "模型对齐",
+      "预训练数据",
+      "模型评估"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-11",
+    "reprint": true
+  },
+  {
+    "kind": "recsys",
     "date": "2026-12-10",
     "title": "用共看行为训练短视频召回向量",
     "intro": "本期介绍 Meta 如何结合共看数据与训练期的解释任务，让常被同一批人观看的视频在向量空间里更接近。上线时只替换召回向量，线上链路无需执行解释任务。",
