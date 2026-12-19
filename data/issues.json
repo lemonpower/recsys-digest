@@ -1,5 +1,18 @@
 [
   {
+    "kind": "ai",
+    "date": "2026-12-12",
+    "title": "GPT-6.3 Astra 的原生音频与长时任务",
+    "intro": "本期介绍 OpenAI 发布的 GPT-6.3 Astra 如何直接处理音频，并通过持久模式运行长时任务。另关注 Pinecone 如何并行处理向量数据库中按条件执行的批量更新。",
+    "tags": [
+      "原生音频",
+      "长时任务",
+      "向量数据库"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-12",
+    "reprint": true
+  },
+  {
     "kind": "recsys",
     "date": "2026-12-11",
     "title": "用辅助预测头减轻广告转化标签噪声",
