@@ -1,5 +1,31 @@
 [
   {
+    "kind": "recsys",
+    "date": "2026-12-14",
+    "title": "生成式召回如何减少束搜索的重复计算",
+    "intro": "本期介绍 Walmart 的 MaLaCo 如何让骨干网络只读取一次用户历史，再用轻量模块逐位生成语义 ID。这样在扩展候选时可以复用历史表示，减少束搜索反复运行骨干网络的开销。",
+    "tags": [
+      "生成式召回",
+      "束搜索",
+      "语义 ID"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-12-14",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-12-14",
+    "title": "为模型和硬件定制推理引擎",
+    "intro": "本期介绍 μSmith 如何让编程智能体为指定模型与硬件生成推理引擎，并决定哪些计算可以融合或重叠执行。另梳理 Netflix 拆分推理服务后，如何区分网络传输与集群排队的延迟。",
+    "tags": [
+      "推理引擎",
+      "算子融合",
+      "模型服务"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-14",
+    "reprint": true
+  },
+  {
     "kind": "ai",
     "date": "2026-12-13",
     "title": "智能体能否跑通大模型研发全流程",
