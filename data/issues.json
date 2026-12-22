@@ -1,6 +1,32 @@
 [
   {
     "kind": "recsys",
+    "date": "2026-12-15",
+    "title": "生成式广告标题如何在线选优",
+    "intro": "本期比较百度和 Pinterest 如何从大量生成的广告标题中在线挑选创意，并用探索流量收集反馈。候选增多时，预估点击率最高的标题更容易被高估，点击后的质量信号可以帮助选择器判断。",
+    "tags": [
+      "广告创意",
+      "在线选择",
+      "点击率预测"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-12-15",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-12-15",
+    "title": "用实时视频操作电脑与动态委派子任务",
+    "intro": "本期介绍 OpenAI Skydive 如何通过实时桌面画面操作电脑，并让用户用语音调整指令。另梳理 Perplexity 对比两种模型调度方式的实验，其中一种让强模型在执行过程中把子任务交给成本更低的模型。",
+    "tags": [
+      "电脑操作",
+      "多模型协作",
+      "任务委派"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-15",
+    "reprint": true
+  },
+  {
+    "kind": "recsys",
     "date": "2026-12-14",
     "title": "生成式召回如何减少束搜索的重复计算",
     "intro": "本期介绍 Walmart 的 MaLaCo 如何让骨干网络只读取一次用户历史，再用轻量模块逐位生成语义 ID。这样在扩展候选时可以复用历史表示，减少束搜索反复运行骨干网络的开销。",
