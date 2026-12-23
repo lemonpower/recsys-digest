@@ -1,6 +1,32 @@
 [
   {
     "kind": "recsys",
+    "date": "2026-12-16",
+    "title": "智能体改推荐模型后如何验证",
+    "intro": "本期介绍百度如何用快速评估推进模型探索，再通过更严格的验证决定能否更新正式基线。文章也梳理了腾讯的模型结构检查和 Meta 用人工复核识别评测缺陷的案例。",
+    "tags": [
+      "推荐系统",
+      "自动化调优",
+      "模型评估"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-12-16",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-12-16",
+    "title": "增加智能体数量能节省多少时间",
+    "intro": "本期介绍 Anthropic 如何在总工时相同的条件下比较不同规模的智能体团队。较大的团队更快接近最终成绩，但在任务启动阶段会消耗更多输出 token。",
+    "tags": [
+      "多智能体",
+      "并行协作",
+      "推理成本"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-16",
+    "reprint": true
+  },
+  {
+    "kind": "recsys",
     "date": "2026-12-15",
     "title": "生成式广告标题如何在线选优",
     "intro": "本期比较百度和 Pinterest 如何从大量生成的广告标题中在线挑选创意，并用探索流量收集反馈。候选增多时，预估点击率最高的标题更容易被高估，点击后的质量信号可以帮助选择器判断。",
