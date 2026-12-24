@@ -1,6 +1,32 @@
 [
   {
     "kind": "recsys",
+    "date": "2026-12-17",
+    "title": "用短摘要复用广告精排的长序列",
+    "intro": "本期介绍腾讯 RecFormer 如何把用户长行为序列压缩成短摘要，让候选广告与摘要交互。同一次请求中的所有候选可以共享长序列的计算结果。",
+    "tags": [
+      "广告精排",
+      "行为序列",
+      "推理效率"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-12-17",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-12-17",
+    "title": "怎样训练研究智能体并行协作",
+    "intro": "本期介绍 Perplexity 如何用强化学习训练多个智能体分工开展联网研究。当奖励同时考虑调用成本和团队完成任务的总耗时，智能体更倾向于并行处理子任务。",
+    "tags": [
+      "多智能体",
+      "强化学习",
+      "并行协作"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-17",
+    "reprint": true
+  },
+  {
+    "kind": "recsys",
     "date": "2026-12-16",
     "title": "智能体改推荐模型后如何验证",
     "intro": "本期介绍百度如何用快速评估推进模型探索，再通过更严格的验证决定能否更新正式基线。文章也梳理了腾讯的模型结构检查和 Meta 用人工复核识别评测缺陷的案例。",
