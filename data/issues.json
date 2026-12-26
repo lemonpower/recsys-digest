@@ -1,5 +1,44 @@
 [
   {
+    "kind": "ai",
+    "date": "2026-12-19",
+    "title": "让智能体为新芯片编写注意力算子",
+    "intro": "本期介绍 OpenAI 与 Etched 如何让模型依据芯片文档编写注意力算子，再用实测反馈迭代。案例同时检查了数值正确性，以及算子性能距离硬件上限还有多远。",
+    "tags": [
+      "注意力算子",
+      "推理加速",
+      "AI 芯片"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-19",
+    "reprint": true
+  },
+  {
+    "kind": "recsys",
+    "date": "2026-12-18",
+    "title": "把视觉相关性判断蒸馏到搜索排序",
+    "intro": "本期介绍 Pinterest 如何用视觉语言模型为搜索词与图片内容标注相关性，再把这些判断蒸馏到线上交叉编码器。文章还比较了新模型与原有双塔模型对复杂多属性查询的表现。",
+    "tags": [
+      "搜索排序",
+      "多模态相关性",
+      "知识蒸馏"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-12-18",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-12-18",
+    "title": "循环 Transformer 怎样复用中间表示",
+    "intro": "本期介绍 ARLoop 公开的训练方案与模型权重，并讨论循环 Transformer 在重复计算时需要保留多少轮中间表示。另关注 Mistral 发布的两款开放权重模型。",
+    "tags": [
+      "循环 Transformer",
+      "开放权重",
+      "训练方法"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-18",
+    "reprint": true
+  },
+  {
     "kind": "recsys",
     "date": "2026-12-17",
     "title": "用短摘要复用广告精排的长序列",
