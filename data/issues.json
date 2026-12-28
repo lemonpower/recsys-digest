@@ -1,5 +1,31 @@
 [
   {
+    "kind": "recsys",
+    "date": "2026-12-21",
+    "title": "用大模型教小模型融合推荐分数",
+    "intro": "本期介绍 Meta 如何让离线大模型对整份候选列表排序，再用排序结果训练小型单调加性模型。小模型在线上把多个预估分合成一个排序分。",
+    "tags": [
+      "多目标排序",
+      "知识蒸馏",
+      "推荐系统"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-12-21",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-12-21",
+    "title": "阿拉伯语转写为何受提示语言影响",
+    "intro": "本期介绍 NVIDIA 的转写实验。语音编码器输出相同，把转写指令从英语换成阿拉伯语后，词错误率下降。",
+    "tags": [
+      "语音识别",
+      "阿拉伯语",
+      "提示词"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-21",
+    "reprint": true
+  },
+  {
     "kind": "ai",
     "date": "2026-12-20",
     "title": "同等算力下，多个智能体更有效吗",
