@@ -1,6 +1,32 @@
 [
   {
     "kind": "recsys",
+    "date": "2026-12-22",
+    "title": "用跨入口订单改进转化率预测",
+    "intro": "本期介绍美团的 CEOS 如何将用户从搜索等其他入口购买同一商品的订单纳入训练。辅助预测头负责学习这类转化信号，线上打分沿用原有公式。",
+    "tags": [
+      "转化率预测",
+      "跨入口转化",
+      "多任务学习"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/daily-report-2026-12-22",
+    "reprint": true
+  },
+  {
+    "kind": "ai",
+    "date": "2026-12-22",
+    "title": "在线蒸馏需要多少教师反馈",
+    "intro": "本期介绍 Amazon 如何让学生模型先生成推理轨迹，再比较不同数量的教师反馈。在这组实验里，每条轨迹只保留极少位置的监督信号，仍能提高学生模型的推理表现。",
+    "tags": [
+      "在线蒸馏",
+      "推理训练",
+      "稀疏监督"
+    ],
+    "sourceUrl": "https://blog.recsys-frontier.com/article/ai-daily-2026-12-22",
+    "reprint": true
+  },
+  {
+    "kind": "recsys",
     "date": "2026-12-21",
     "title": "用大模型教小模型融合推荐分数",
     "intro": "本期介绍 Meta 如何让离线大模型对整份候选列表排序，再用排序结果训练小型单调加性模型。小模型在线上把多个预估分合成一个排序分。",
